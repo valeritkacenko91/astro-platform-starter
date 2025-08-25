@@ -1,4 +1,9 @@
 ---
+import data from '../../landing.json';
+const cc = data.default_currency ?? 'UAH';
+const fmt = (n) => new Intl.NumberFormat(data.default_locale || 'uk', { style: 'currency', currency: cc, maximumFractionDigits: 0 }).format(n);
+---
+---
 import Layout from '../layouts/Layout.astro';
 import ContextAlert from '../components/ContextAlert.astro';
 import Markdown from '../components/Markdown.astro';
