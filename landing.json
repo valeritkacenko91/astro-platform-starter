@@ -1,0 +1,26 @@
+{
+  "brand_name": "MyBrand",
+  "default_locale": "uk",
+  "default_currency": "UAH",
+  "offer": {
+    "title": "СуперГаджет 3000",
+    "subtitle": "Новинка 2025",
+    "description": "Короткий опис офферу (2–3 речення).",
+    "price": 799,
+    "old_price": 999,
+    "image_url": "/images/hero.webp"
+  },
+  "features": ["72 год автономності", "Швидка зарядка", "Гарантія 12 міс"],
+  "timer_deadline": "2025-12-31T21:00:00+02:00",
+  "upsell": { "title": "Чохол -50%", "price": 199 },
+  "policy_links": { "privacy": "/privacy.html", "terms": "/terms.html" },
+  "contact_info": {
+    "phone": "+380501234567",
+    "support_email": "support@example.com",
+    "messengers": {
+      "telegram": "https://t.me/MyBrand",
+      "viber": "viber://chat?number=380501234567",
+      "whatsapp": "https://wa.me/380501234567"
+    }
+  }
+}
